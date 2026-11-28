@@ -23,6 +23,8 @@ Waveform Workout is a two-output signal source for checking an oscilloscope and 
 
 ## Oscilloscope exercises
 
+![MODE and VALUE matrix showing button order and choices for all six exercise rows](https://raw.githubusercontent.com/wiki/baldengineer/Waveform-Workout/mode-value-matrix.svg)
+
 | Panel row | VALUE choices in cycle order | What comes out |
 | --- | --- | --- |
 | **SHAPE** | Sine, square, triangle | Matching waveforms on A and B, centered at +0.75 V. |

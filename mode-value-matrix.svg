@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="407" viewBox="0 0 730 407" role="img" aria-labelledby="title description">
+  <title id="title">Waveform Workout MODE and VALUE matrix</title>
+  <desc id="description">MODE cycles down the rows. VALUE cycles across a row. SHAPE: sine, square, triangle. AMP: 200, 500, or 1000 millivolts peak to peak. FREQ: 100 hertz, 1 kilohertz, or 10 kilohertz. DC: 250 millivolts, 500 millivolts, or 1 volt. XY: 0, 90, or 180 degrees, followed by drift on supported builds. TRIG: rare pulse, pulse width, or missing pulse.</desc>
+  <rect x="1" y="1" width="728" height="405" rx="16" fill="#f5f8fb" stroke="#bbc9d7"/>
+  <g font-family="system-ui, Segoe UI, sans-serif" fill="#182a3d">
+    <text x="24" y="39" font-size="26" font-weight="700">MODE / VALUE matrix</text>
+    <text x="24" y="65" font-size="16">MODE cycles down the rows. VALUE cycles across the active row.</text>
+
+    <rect x="24" y="86" width="682" height="276" rx="8" fill="#ffffff"/>
+    <path d="M32 86h666a8 8 0 0 1 8 8v34H24V94a8 8 0 0 1 8-8Z" fill="#17324d"/>
+    <path d="M24 167h682v39H24z M24 245h682v39H24z M24 323h682v31a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z" fill="#edf3f8"/>
+    <path d="M132 128v234 M287 128v234 M442 128v234 M597 128v234 M24 167h682 M24 206h682 M24 245h682 M24 284h682 M24 323h682" fill="none" stroke="#d3dee8"/>
+    <rect x="24" y="86" width="682" height="276" rx="8" fill="none" stroke="#aabccd"/>
+
+    <g font-size="16" font-weight="700" fill="#ffffff">
+      <text x="41" y="113">MODE</text>
+      <g text-anchor="middle">
+        <text x="210" y="113">VALUE 1</text>
+        <text x="365" y="113">VALUE 2</text>
+        <text x="520" y="113">VALUE 3</text>
+        <text x="652" y="113">VALUE 4</text>
+      </g>
+    </g>
+    <g font-size="17" font-weight="700">
+      <text x="41" y="154">SHAPE</text>
+      <text x="41" y="193">AMP</text>
+      <text x="41" y="232">FREQ</text>
+      <text x="41" y="271">DC</text>
+      <text x="41" y="310">XY</text>
+      <text x="41" y="349">TRIG</text>
+    </g>
+    <g font-size="18" text-anchor="middle">
+      <text x="210" y="154">Sine</text>
+      <text x="365" y="154">Square</text>
+      <text x="520" y="154">Triangle</text>
+      <text x="210" y="193">200 mVpp</text>
+      <text x="365" y="193">500 mVpp</text>
+      <text x="520" y="193">1 Vpp</text>
+      <text x="210" y="232">100 Hz</text>
+      <text x="365" y="232">1 kHz</text>
+      <text x="520" y="232">10 kHz</text>
+      <text x="210" y="271">+250 mV</text>
+      <text x="365" y="271">+500 mV</text>
+      <text x="520" y="271">+1 V</text>
+      <text x="210" y="310">0°</text>
+      <text x="365" y="310">90°</text>
+      <text x="520" y="310">180°</text>
+      <text x="652" y="310" font-weight="700">Drift*</text>
+      <text x="210" y="349">Rare pulse</text>
+      <text x="365" y="349">Pulse width</text>
+      <text x="520" y="349">Missing pulse</text>
+    </g>
+    <text x="24" y="388" font-size="16">* Drift appears on firmware builds that include it.</text>
+  </g>
+</svg>
