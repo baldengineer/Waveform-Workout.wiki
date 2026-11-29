@@ -1,6 +1,7 @@
 Waveform Workout is a two-output signal source for checking an oscilloscope and practicing its controls. The Rev 1 firmware provides repeating waveforms, DC levels, XY patterns, and trigger exercises. You can run every exercise from the front panel. USB adds a serial console for reading and editing settings.
 
 - [Quick start](#quick-start)
+- [Board connections and test points](#board-connections-and-test-points)
 - [Front-panel controls](#front-panel-controls)
 - [Oscilloscope exercises](#oscilloscope-exercises)
 - [USB serial console](#usb-serial-console)
@@ -9,10 +10,20 @@ Waveform Workout is a two-output signal source for checking an oscilloscope and 
 
 ## Quick start
 
-1. Power the programmed board with SW1 on and JP1 fitted. If you need to program a board, follow the [firmware build and flash instructions](https://github.com/baldengineer/Waveform-Workout/blob/main/firmware/README.md#build-and-flash).
+1. Fit JP1 and set SW1 to the connected power source (USB or battery). If you need to program a board, follow the [firmware build and flash instructions](https://github.com/baldengineer/Waveform-Workout/blob/main/firmware/README.md#build-and-flash).
 2. Connect scope CH1 to output **A (J2)**. For two-channel exercises, connect CH2 to **B (TP3)**. Use board ground **TP4** for the probe ground clips.
 3. Set the scope inputs to **1 MΩ** and **DC coupling**. If using probes, match the scope's probe setting to the probe attenuation. Start at about **500 mV/div** and **200 µs/div**, with a rising-edge trigger on CH1 near **+0.75 V**.
 4. With no valid saved settings, both outputs show a nominal **1 kHz sine at 1 Vpp**, centered at **+0.75 V**. The trace should span about **+0.25 V to +1.25 V**, with a **1 ms** period. A previously used board starts with its last saved settings. Use the [USB serial console](#usb-serial-console) to enter the defaults if you want to reproduce this check.
+
+## Board connections and test points
+
+The maps show the Rev 1 PCB. The top view has the BNC on the left. Flip the board left to right for the bottom view.
+
+[![Top view of the Rev 1 PCB with the controls, connectors and all 17 test points labeled](https://raw.githubusercontent.com/wiki/baldengineer/Waveform-Workout/board-top.svg)](https://raw.githubusercontent.com/wiki/baldengineer/Waveform-Workout/board-top.svg)
+
+[![Bottom view of the Rev 1 PCB with the BNC, battery and jumper pads and the output B test point labeled](https://raw.githubusercontent.com/wiki/baldengineer/Waveform-Workout/board-bottom.svg)](https://raw.githubusercontent.com/wiki/baldengineer/Waveform-Workout/board-bottom.svg)
+
+For a scope check, use **J2 (A OUT)**, **TP3 (B OUT)** and **TP4 (GND)**. TP3 is accessible from either side. The other test points and the ground loops are on the top.
 
 ## Front-panel controls
 

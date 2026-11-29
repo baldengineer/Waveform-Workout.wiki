@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="614" viewBox="0 0 1110 614" role="img" aria-labelledby="title desc">
+  <title id="title">Waveform Workout Rev 1 — Bottom view</title>
+  <desc id="desc">Solder-side map, flipped left to right from the top view. The BNC is on the right. Labels identify output B, BNC center and shell, the current jumper pads, battery input, and battery holder wire pads.</desc>
+  <rect class="paper" fill="#f7fafc" stroke="#bdcbd5" x="1" y="1" width="1108" height="612" rx="18" />
+  <text class="headline" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="31px" font-weight="720" x="32" y="43">Bottom view · Waveform Workout Rev 1</text>
+  <text class="subtitle" font-family="system-ui, Segoe UI, sans-serif" fill="#354f66" font-size="18px" x="33" y="70">Solder side · BNC at right, USB-C at left</text>
+  <rect class="board" fill="#e1eee9" stroke="#487969" stroke-width="2.5" x="60" y="152" width="801.31" height="367.5" rx="20" />
+  <rect class="part" fill="#d7e2ea" stroke="#647b90" stroke-width="1.5" x="718.07" y="273.72" width="142.11" height="124.46" rx="8" />
+  <rect class="part" fill="#d7e2ea" stroke="#647b90" stroke-width="1.5" x="856.18" y="300.97" width="205" height="70" rx="10" />
+  <rect class="part" fill="#d7e2ea" stroke="#647b90" stroke-width="1.5" x="1063" y="295.97" width="13" height="80" rx="3" />
+  <rect class="ghost" fill="#edf3f7" fill-opacity=".85" stroke="#708697" stroke-width="1.65" stroke-dasharray="6 4" x="224.64" y="202.57" width="472.95" height="280.08" rx="13" />
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="455" y="333" text-anchor="middle">BT1 · Optional 9 V PP3 holder<tspan class="detail" x="455" dy="19" font-size="16px" font-weight="500" fill="#354f66">Dashed outline marks the holder footprint</tspan></text>
+  <rect class="ghost" fill="#edf3f7" fill-opacity=".85" stroke="#708697" stroke-width="1.65" stroke-dasharray="6 4" x="58.52" y="291.75" width="75" height="88" rx="7" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M96.02 379.75 L96.02 428" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M833.47 178.36 L833.47 125" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M280.875 116 L280.875 147 L256.43 147 L256.43 168" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M293.32 175.03 L293.32 194 L308 197" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M268.43 175.03 L268.43 194 L238 197" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M107 116 L107 149 L94.18 149 L94.18 167" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M94.18 178.36 L119 178" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M94.18 203.25 L112 203 L119 211" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M175.64 280.38 L192 280 L208 280" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M175.64 404.84 L193 405 L208 409" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M737.19 311.47 L727 311 L717 298" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M737.19 335.97 L731 336 L715 354" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M786.68 385.46 L786.68 422 L804 431" />
+  <path class="lead" fill="none" stroke="#64778a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M1007 370.97 L1007 408" />
+  <rect class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" x="86.18" y="170.36" width="16" height="16" rx="2" />
+  <circle class="hole" fill="#40576b" cx="94.18" cy="178.36" r="3.1" />
+  <circle class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" cx="94.18" cy="203.25" r="8" />
+  <circle class="hole" fill="#40576b" cx="94.18" cy="203.25" r="3.1" />
+  <rect class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" x="285.32" y="167.03" width="16" height="16" rx="2" />
+  <circle class="hole" fill="#40576b" cx="293.32" cy="175.03" r="3.1" />
+  <circle class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" cx="268.43" cy="175.03" r="8" />
+  <circle class="hole" fill="#40576b" cx="268.43" cy="175.03" r="3.1" />
+  <rect class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" x="167.64" y="272.38" width="16" height="16" rx="2" />
+  <circle class="hole" fill="#40576b" cx="175.64" cy="280.38" r="3.1" />
+  <circle class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" cx="175.64" cy="404.84" r="8" />
+  <circle class="hole" fill="#40576b" cx="175.64" cy="404.84" r="3.1" />
+  <circle class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" cx="833.47" cy="178.36" r="8" />
+  <circle class="hole" fill="#40576b" cx="833.47" cy="178.36" r="3.1" />
+  <rect class="ring" fill="#ffcf75" stroke="#725519" stroke-width="1.65" x="729.19" y="327.97" width="16" height="16" rx="2" />
+  <circle class="hole" fill="#40576b" cx="737.19" cy="335.97" r="3.1" />
+  <circle class="ground" fill="#edf6ff" stroke="#416789" stroke-width="1.8" cx="737.19" cy="311.47" r="8" />
+  <circle class="hole" fill="#40576b" cx="737.19" cy="311.47" r="3" />
+  <circle class="mount" fill="#e4ebee" stroke="#647b90" stroke-width="1.5" cx="786.68" cy="286.48" r="8" />
+  <circle class="hole" fill="#40576b" cx="786.68" cy="286.48" r="3.5" />
+  <circle class="mount" fill="#e4ebee" stroke="#647b90" stroke-width="1.5" cx="786.68" cy="385.46" r="8" />
+  <circle class="hole" fill="#40576b" cx="786.68" cy="385.46" r="3.5" />
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="112" y="459" text-anchor="middle">USB-C edge<tspan class="detail" x="112" dy="19" font-size="16px" font-weight="500" fill="#354f66">J1 is on top</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="834" y="101" text-anchor="middle">TP3<tspan class="detail" x="834" dy="19" font-size="16px" font-weight="500" fill="#354f66">B OUT</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="280.875" y="108" text-anchor="middle">JP1 · Current jumper</text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="318" y="218" text-anchor="middle">Pin 1<tspan class="detail" x="318" dy="19" font-size="16px" font-weight="500" fill="#354f66">SOURCE</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="226" y="218" text-anchor="middle">Pin 2<tspan class="detail" x="226" dy="19" font-size="16px" font-weight="500" fill="#354f66">LDO IN</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="107" y="107" text-anchor="middle">J5 · Battery input</text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="127" y="182" text-anchor="start">1 · BAT+</text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="127" y="217" text-anchor="start">2 · GND</text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="216" y="279" text-anchor="start">BT1 +<tspan class="detail" x="216" dy="19" font-size="16px" font-weight="500" fill="#354f66">BAT+</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="216" y="410" text-anchor="start">BT1 −<tspan class="detail" x="216" dy="19" font-size="16px" font-weight="500" fill="#354f66">GND</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="660" y="290" text-anchor="middle">J2 pin 2<tspan class="detail" x="660" dy="19" font-size="16px" font-weight="500" fill="#354f66">GND / shell</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="660" y="367" text-anchor="middle">J2 pin 1<tspan class="detail" x="660" dy="19" font-size="16px" font-weight="500" fill="#354f66">A OUT / center</tspan></text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="804" y="447" text-anchor="middle">BNC mounting feet</text>
+  <text class="label" font-family="system-ui, Segoe UI, sans-serif" fill="#172b41" font-size="18px" font-weight="700" x="1003" y="426" text-anchor="middle">J2 · A OUT<tspan class="detail" x="1003" dy="19" font-size="16px" font-weight="500" fill="#354f66">BNC connector</tspan></text>
+  <text class="note" font-family="system-ui, Segoe UI, sans-serif" fill="#354f66" x="32" y="592" font-size="16px" font-weight="500">TP3 is accessible from both faces. The other test points and the ground loops are on the top.</text>
+</svg>
