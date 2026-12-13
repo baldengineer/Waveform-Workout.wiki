@@ -3,7 +3,7 @@ Waveform Workout is a two-output signal source for checking an oscilloscope and 
 - [Quick start](#quick-start)
 - [Board connections and test points](#board-connections-and-test-points)
 - [Front-panel controls](#front-panel-controls)
-- [Oscilloscope exercises](#oscilloscope-exercises)
+- [Oscilloscope exercises](#oscilloscope-exercises) and [scope screenshots](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots)
 - [USB serial console](#usb-serial-console) or [J-Link RTT](#j-link-rtt)
 - [Trainer commands](#trainer-commands)
   - [Saved settings](#saved-settings)
@@ -41,20 +41,30 @@ For a scope check, use **J2 (A OUT)**, **TP3 (B OUT)** and **TP4 (GND)**. TP3 is
 
 ![MODE and VALUE matrix showing button order and choices for all six exercise rows](https://raw.githubusercontent.com/wiki/baldengineer/Waveform-Workout/mode-value-matrix.svg)
 
+Select a mode name to see its [oscilloscope screenshots](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots).
+
 | Panel row | VALUE choices in cycle order | What comes out |
 | --- | --- | --- |
-| **SHAPE** | Sine, square, triangle | Matching waveforms on A and B, centered at +0.75 V. |
-| **AMP** | 200 mVpp, 500 mVpp, 1 Vpp | Adjusts the peak-to-peak amplitude of the shared waveform. |
-| **FREQ** | 100 Hz, 1 kHz, 10 kHz | Adjusts the frequency of the shared waveform. The periods are 10 ms, 1 ms, and 100 µs. |
-| **DC** | +250 mV, +500 mV, +1 V | The selected steady voltage appears on both outputs. |
-| **XY** | 0°, 90°, 180°, drift | Two sines at the saved AMP setting. B has a fixed phase relative to A or runs slightly faster in drift. |
-| **TRIG** | Rare pulse, pulse width, missing pulse | A carries the logic-level exercise. B marks an event in the sequence. |
+| [**SHAPE**](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#shape) | Sine, square, triangle | Matching waveforms on A and B, centered at +0.75 V. |
+| [**AMP**](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#amp) | 200 mVpp, 500 mVpp, 1 Vpp | Adjusts the peak-to-peak amplitude of the shared waveform. |
+| [**FREQ**](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#freq) | 100 Hz, 1 kHz, 10 kHz | Adjusts the frequency of the shared waveform. The periods are 10 ms, 1 ms, and 100 µs. |
+| [**DC**](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#dc) | +250 mV, +500 mV, +1 V | The selected steady voltage appears on both outputs. |
+| [**XY**](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#xy) | 0°, 90°, 180°, then drift presets labeled 0.1, 0.3 or 0.5 Hz | Two sines at the saved AMP setting. B has a fixed phase relative to A or runs slightly faster in drift. |
+| [**TRIG**](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#trig) | Rare pulse, pulse width, missing pulse | A carries the logic-level exercise. B marks an event in the sequence. |
 
 **Shape, amplitude, and frequency.** These three rows edit one waveform. For example, select square in SHAPE, 500 mVpp in AMP, and 10 kHz in FREQ. The resulting square wave has all three settings. Compare the scope's automatic measurements with the values you selected. For DC, use DC coupling and check where the trace sits relative to ground.
 
-**XY.** Connect both channels, give them equal vertical scales, center both traces, and select the scope's XY display. With A on X and B on Y, expect a rising diagonal at 0°, a circle at 90°, and a falling diagonal at 180°. At 90°, normal time display shows B leading A by 250 µs.
+**XY.** Select the scope’s XY display and put A on X and B on Y. Center both traces and adjust the axes so one volt spans the same distance in both directions. Expect a rising diagonal at 0°, a circle at 90°, and a falling diagonal at 180°. On a wide plot, equal volts per division can stretch the circle into an ellipse. In time view at 90°, B leads A by 250 µs.
 
-**XY drift.** Press VALUE once more after 180°, or enter `xy drift` followed by `mode xy` in the shell. The center VALUE LED lights blue. By default A runs at 1,000 Hz and B at about 1,001 Hz. The figure cycles through lines, ellipses, and circles as the relative phase makes one full turn in about a second. You can [slow it down or speed it up](#temporary-frequency-and-xy-drift) from the shell.
+**XY drift.** The three green VALUE positions indicate the fixed phases. After 180°, press VALUE to cycle through the three blue drift settings, then back to green 0°. Output B runs slightly faster than A, so the figure moves through lines, ellipses and circles. The OLED shows the requested rate. The timer rounds it to one of the rates below.
+
+| Blue LED | Shell preset | Nominal difference between B and A | Time per turn |
+| --- | --- | ---: | ---: |
+| VALUE 1 | `xy drift0.1` | 0.084 Hz | 11.95 s |
+| VALUE 2 | `xy drift0.3` | 0.251 Hz | 3.98 s |
+| VALUE 3 | `xy drift0.5` | 0.502 Hz | 1.99 s |
+
+Enter `amp 1Vpp`, `xy drift0.1` and then `mode xy` to reproduce the [drift screenshots](https://github.com/baldengineer/Waveform-Workout/wiki/Oscilloscope-Screenshots#xy-drift). The older `xy drift` command selects the first blue setting. You can also [change the speed temporarily](#temporary-frequency-and-xy-drift).
 
 ### Trigger exercises
 
@@ -115,7 +125,7 @@ Enter a field name alone to read it, such as `amp`. Add a value to save it immed
 | `amp` | `200mVpp`, `500mVpp`, `1Vpp` | `1Vpp` |
 | `freq` | `100Hz`, `1kHz`, `10kHz` | `1kHz` |
 | `dc` | `250mV`, `500mV`, `1V` | `250mV` |
-| `xy` | `0deg`, `90deg`, `180deg`, `drift` | `0deg` |
+| `xy` | `0deg`, `90deg`, `180deg`, `drift0.1`, `drift0.3`, `drift0.5` | `0deg` |
 | `trig` | `rare-pulse`, `pulse-width`, `missing` | `rare-pulse` |
 | `oled_addr` | `0x3C`, `0x3D` (takes effect on the next boot) | `0x3D` |
 | `led_timeout` | `1`–`255` seconds, or `off` / `0` for always on | `2` |
@@ -134,7 +144,7 @@ To check whether your firmware supports temporary tuning, enter `drift` by itsel
 | Exercise | Set a temporary rate | Read the current rate | Restore the preset |
 | --- | --- | --- | --- |
 | SHAPE, AMP or FREQ | `freq 1234` sets both outputs. Use whole hertz from 1 to 10,000. | `freq` | `freq preset` returns to the saved frequency. |
-| XY with drift selected | `drift 0.25` sets the beat frequency (B minus A). Use 0.05 to 20 Hz with up to three decimal places. | `drift` | `drift preset` restores the 1.001 Hz beat. |
+| XY with drift selected | `drift 0.25` sets the beat frequency (B minus A). Use 0.05 to 20 Hz with up to three decimal places. | `drift` | `drift preset` restores the selected blue preset. |
 
 `show` lists the saved settings first, then any temporary `freq_hz` and `drift` values. The timer rounds to available rates. For example, the reply to `freq 1234` is `freq_hz 1234 (nominal 1234.060 Hz, temporary)`.
 
@@ -143,12 +153,12 @@ On the FREQ row, the center VALUE LED turns blue for a temporary frequency. Chan
 **Try a slower XY pattern.** Enter the first two commands to save the exercise. The third changes the speed for this session.
 
 ```text
-xy drift
+xy drift0.5
 mode xy
 drift 0.25
 ```
 
-A stays at 1,000 Hz. B runs at about 1,000.250 Hz, so it gains one full cycle every four seconds. Enter `drift preset` to return to the original speed. RESET clears both temporary rates.
+During this override, A runs at 1,000 Hz. B runs at about 1,000.250 Hz, so it gains one full cycle every four seconds. Enter `drift preset` to return to the original speed. RESET clears both temporary rates.
 
 ### Board ID and LEDs
 
