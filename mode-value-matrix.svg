@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="730" height="407" viewBox="0 0 730 407" role="img" aria-labelledby="title description">
   <title id="title">Waveform Workout MODE and VALUE matrix</title>
-  <desc id="description">MODE cycles down the rows. VALUE cycles across a row. SHAPE: sine, square, triangle. AMP: 200, 500, or 1000 millivolts peak to peak. FREQ: 100 hertz, 1 kilohertz, or 10 kilohertz. DC: 250 millivolts, 500 millivolts, or 1 volt. XY: 0, 90, or 180 degrees, followed by drift on supported builds. TRIG: rare pulse, pulse width, or missing pulse.</desc>
+  <desc id="description">MODE cycles down the rows. VALUE cycles across a row. SHAPE: sine, square, triangle. AMP: 200, 500, or 1000 millivolts peak to peak. FREQ: 100 hertz, 1 kilohertz, or 10 kilohertz. DC: 250 millivolts, 500 millivolts, or 1 volt. XY: 0, 90, or 180 degrees, followed by drift with the center VALUE LED blue. TRIG: rare pulse, pulse width, or missing pulse.</desc>
   <rect x="1" y="1" width="728" height="405" rx="16" fill="#f5f8fb" stroke="#bbc9d7"/>
   <g font-family="system-ui, Segoe UI, sans-serif" fill="#182a3d">
     <text x="24" y="39" font-size="26" font-weight="700">MODE / VALUE matrix</text>
@@ -50,6 +50,6 @@
       <text x="365" y="349">Pulse width</text>
       <text x="520" y="349">Missing pulse</text>
     </g>
-    <text x="24" y="388" font-size="16">* Drift appears on firmware builds that include it.</text>
+    <text x="24" y="388" font-size="16">* In XY, the center VALUE LED lights blue for drift.</text>
   </g>
 </svg>
